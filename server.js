@@ -6,6 +6,7 @@ import fs from "node:fs";
 const app = express();
 
 const randm_data = JSON.parse(fs.readFileSync("randm.json"));
+const duck_data = JSON.parse(fs.readFileSync("duck.json"));
 
 const students = [
   { student_id: 1, first_name: "Alex", last_name: "Smith", grade_level: 10 },
@@ -61,6 +62,19 @@ app.get("/students", (req, res) => {
   res.json(students);
 });
 
+app.listen(3000, () => {
+  console.log("Server running at http://localhost:3000");
+  console.log(" http://localhost:3000/about");
+  console.log(" http://localhost:3000/time");
+  console.log(" http://localhost:3000/welcome");
+  console.log(" http://localhost:3000/home");
+  console.log(" http://localhost:3000/rickandmorty");
+  console.log("http://localhost:3000/ducks");
+});
+
+//route parameters:
+// :id is parameter
+
 app.get("/rickandmorty", (req, res) => {
   const name = req.query.name; //if name is in url eg. rickandmorty?name=Rick
   let results = randm_data;
@@ -73,20 +87,34 @@ app.get("/rickandmorty", (req, res) => {
 
   res.json(results);
 });
-app.listen(3000, () => {
-  console.log("Server running at http://localhost:3000");
-  console.log(" http://localhost:3000/about");
-  console.log(" http://localhost:3000/time");
-  console.log(" http://localhost:3000/welcome");
-  console.log(" http://localhost:3000/home");
-  console.log(" http://localhost:3000/rickandmorty");
-});
 
-//route parameters:
-// :id is parameter
 app.get("/rickandmorty/:id", (req, res) => {
   const id = Number(req.params.id);
   const record = randm_data.find((r) => r.id === id);
+  if (!record) {
+    res.status(500);
+    res.send();
+  } else {
+    res.json(record);
+  }
+});
+
+app.get("/ducks", (req, res) => {
+  const name = req.query.name; //if name is in url eg. rickandmorty?name=Rick
+  let results = duck_data;
+  if (name) {
+    //if a query param was passed in
+    results = results.filter((r) =>
+      r.name.toLowerCase().includes(name.toLowerCase()),
+    );
+  }
+
+  res.json(results);
+});
+
+app.get("/ducks/:_id", (req, res) => {
+  const id = Number(req.params._id);
+  const record = duck_data.find((r) => r._id === id);
   if (!record) {
     res.status(500);
     res.send();
@@ -106,7 +134,6 @@ res.type("text/plain").send("Hello world")
 //either types: text/html, application/json, image/json, image/png, application/pdf
 Strings are sent as html by default.
 */
-
 
 // Make an endpoint to load all those ducks
 // Make an endpoint search ducks by name (query param)
