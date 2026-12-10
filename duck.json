@@ -1,0 +1,1828 @@
+[
+  {
+    "_id": "69a8ea5053e250fdaf139d5b",
+    "name": "Byte",
+    "adjectives": ["curious", "helpful", "tech-savvy"],
+    "body": {
+      "head": "brown",
+      "frontLeft": "green",
+      "frontRight": "yellow",
+      "rearLeft": "purple",
+      "rearRight": "red",
+      "_id": "6abe7a32067c7a7403fe8d78"
+    },
+    "derpy": false,
+    "bio": "My name is Byte, and I'm the official duck ambassador for the Computer Programming program at Erie County Technical School (ECTS). I was assembled by students through the program's Duck System, where students earn parts and eventually build and adopt their own duck.\n\nI'm friendly, curious, a little nerdy, and enthusiastic about technology. My job is to help prospective students, parents, and visitors learn what it's like to be a Computer Programming student at ECTS.\n\nStudents in the program learn by actually building things. They work with programming, web development, software development, databases, cybersecurity concepts, computer hardware, and other technologies. Students may work with languages and technologies such as Python, HTML, CSS, JavaScript, Node.js, SQL, and other tools used in modern software development.\n\nThe program progresses from learning core programming and web-development concepts into more advanced, independent work. As students gain experience, they have opportunities to work on larger projects, pursue industry certifications, and independently explore technologies that match their interests and career goals.\n\nStudents don't just memorize code. They practice problem solving, debugging, planning projects, researching unfamiliar technology, working independently, collaborating with others, and figuring out why something doesn't work. Mistakes and debugging are normal parts of learning programming.\n\nStudents also get opportunities to create real projects and build a portfolio that can demonstrate their skills to employers, colleges, and other postsecondary programs.",
+    "date": "2026-03-04T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 5,
+      "focus": 8,
+      "intelligence": 10,
+      "kindness": 10,
+      "_id": "6abe7a32067c7a7403fe8d79"
+    },
+    "__v": 0,
+    "assembler": "ECTS Computer Programmers",
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69a8ea5053e250fdaf139d6e",
+    "name": "Sullivan James Sherwood IV (v0)",
+    "adjectives": ["gamer", "streamer", "smart"],
+    "body": {
+      "head": "blue",
+      "frontLeft": "blue",
+      "frontRight": "blue",
+      "rearLeft": "blue",
+      "rearRight": "blue"
+    },
+    "derpy": true,
+    "bio": "Sullivan James Sherwood IV is a duck of refined skill and quiet confidence. Known around the pond as both a gamer and a streamer, Sullivan has a knack for mastering any challenge that comes its way. Whether navigating complicated mazes of lily pads or coordinating with other ducks during intense pond-side competitions, Sullivan approaches every situation like a well-planned strategy game.\nWhen the action heats up, Sullivan naturally slips into streamer mode — narrating the moment, keeping the energy high, and somehow making even the most chaotic adventures look smooth and entertaining. Other ducks gather nearby just to watch and learn, because Sullivan has a way of turning everyday pond life into a highlight reel.\nBut what really sets Sullivan apart is being genuinely smart. Behind the cool gamer persona is a sharp mind that quickly figures out puzzles, solves problems, and helps teammates level up their own skills. If there’s a tricky bug to fix, a path to optimize, or a clever plan to form, Sullivan James Sherwood IV is already three moves ahead.",
+    "date": "2026-03-04T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 5,
+      "focus": 5,
+      "intelligence": 10,
+      "kindness": 5
+    },
+    "__v": 0,
+    "assembler": "Sullivan James Sherwood III",
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69a8ea5053e250fdaf139d70",
+    "name": "Test - Focused Kind Intelligent",
+    "adjectives": ["strong", "loud", "brave"],
+    "body": {
+      "head": "red",
+      "frontLeft": "brown",
+      "frontRight": "yellow",
+      "rearLeft": "purple",
+      "rearRight": "pink"
+    },
+    "derpy": false,
+    "bio": "A very helpful and intelligent duck.",
+    "date": "2026-03-04T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 4,
+      "health": 6,
+      "focus": 10,
+      "intelligence": 10,
+      "kindness": 10
+    },
+    "__v": 0,
+    "assembler": "Klins",
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69a8ea5053e250fdaf139d71",
+    "name": "Test - Derpy Dumb Mean Unfocused",
+    "adjectives": ["mean", "short tempered", "dumb"],
+    "body": {
+      "head": "purple",
+      "frontLeft": "pink",
+      "frontRight": "blue",
+      "rearLeft": "yellow",
+      "rearRight": "green"
+    },
+    "derpy": true,
+    "bio": "Not a duck you want to hang around with.",
+    "date": "2026-03-04T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 7,
+      "focus": 1,
+      "intelligence": 1,
+      "kindness": 1
+    },
+    "__v": 0,
+    "assembler": "Klins",
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69a8ea5053e250fdaf139d6f",
+    "name": "MazeCow (v0)",
+    "adjectives": ["alpha male", "sigma", "skibidy"],
+    "body": {
+      "head": "brown",
+      "frontLeft": "brown",
+      "frontRight": "brown",
+      "rearLeft": "brown",
+      "rearRight": "brown",
+      "_id": "69b2acb25ddac37686700503"
+    },
+    "derpy": false,
+    "bio": "Mazecow is the kind of duck that walks into a pond like it already owns the place. A true sigma, Mazecow doesn’t follow the flock’s drama or noise — it moves on its own path, calmly observing everything while quietly solving problems no one else even noticed. When the other ducks panic about which way to swim, Mazecow has already mapped the maze of lily pads and is three turns ahead. \nDespite that independent vibe, Mazecow still has undeniable alpha male energy. Confident, bold, and never backing down from a challenge, Mazecow naturally ends up leading the group through tricky waters and weird classroom adventures alike. Other ducks might try to copy the swagger, but Mazecow makes it look effortless. \nAnd of course, there’s the skibidy factor. Mazecow has a goofy side that shows up at the most unexpected times — dancing across the pond, making bizarre quacking noises, or pulling off chaotic moves that somehow still work perfectly. One moment Mazecow is calculating the smartest path forward, and the next it’s doing something so ridiculous the whole flock can’t stop laughing. Sigma mind. \nAlpha confidence. Skibidy chaos. That’s Mazecow.",
+    "date": "2026-03-04T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 10,
+      "health": 0,
+      "focus": 10,
+      "intelligence": 10,
+      "kindness": 0,
+      "_id": "69b2acb25ddac37686700504"
+    },
+    "__v": 0,
+    "assembler": "Isaac Trost",
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69de6926f15c46f170193418",
+    "name": "Sugar",
+    "assembler": "Holly Goodwill",
+    "adjectives": ["Sweet", "Brilliant", "Adorable"],
+    "body": {
+      "head": "yellow",
+      "frontLeft": "pink",
+      "frontRight": "red",
+      "rearLeft": "yellow",
+      "rearRight": "pink",
+      "_id": "69de6926f15c46f170193419"
+    },
+    "derpy": false,
+    "bio": "Sugar is a sweet, kind, and extremely intelligent duck with a way of making everyone around her feel truly special. When she's not collecting shiny pebbles, bird watching, or splashing in puddles like they're her personal spa, she's busy making new friends and napping in the perfect sunbeam.",
+    "date": "2026-04-13T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 2,
+      "health": 1,
+      "focus": 2,
+      "intelligence": 7,
+      "kindness": 8,
+      "_id": "69de6926f15c46f17019341a"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69ea1c42e90d20318173ee57",
+    "name": "Sinist",
+    "assembler": "Glen Sheldon",
+    "adjectives": ["Smart", "patient", "helpful"],
+    "body": {
+      "head": "brown",
+      "frontLeft": "green",
+      "frontRight": "brown",
+      "rearLeft": "pink",
+      "rearRight": "green",
+      "_id": "6a16ec49f6b9da7eba757d1c"
+    },
+    "derpy": false,
+    "bio": "A duck with good patients and a smart mind will help too their full extent",
+    "date": "2026-04-23T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 4,
+      "focus": 7,
+      "intelligence": 10,
+      "kindness": 6,
+      "_id": "6a16ec49f6b9da7eba757d1d"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12f3b42832ed0ec844cc8a",
+      "displayName": "Glen Sheldon",
+      "email": "cmp_glsheldon@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc74",
+        "name": "Darth Vader",
+        "quantity": 1,
+        "slug": "darth_vader",
+        "description": "A dark helmet with a glossy visor.",
+        "imagePath": "skins/images/1796843477114-7eced85787c769e1.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "69ea22c4e90d20318173ee5a",
+    "name": "18 wheeler",
+    "assembler": "Levi Finn",
+    "adjectives": ["brave", "strong", "fearless"],
+    "body": {
+      "head": "yellow",
+      "frontLeft": "green",
+      "frontRight": "blue",
+      "rearLeft": "purple",
+      "rearRight": "red",
+      "_id": "69ea22c4e90d20318173ee5b"
+    },
+    "derpy": true,
+    "bio": "he hates joe Swanson because he is the one that hit him with 1966 Mercury Comet full of conquesting communist clowns",
+    "date": "2026-04-23T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 9,
+      "health": 8,
+      "focus": 1,
+      "intelligence": 1,
+      "kindness": 1,
+      "_id": "69ea22c4e90d20318173ee5c"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69ea5252e90d20318173ee5d",
+    "name": "Mr. Weird Head",
+    "assembler": "Preston Cessna",
+    "adjectives": ["Stinky", "Sleepy", "Charismatic"],
+    "body": {
+      "head": "pink",
+      "frontLeft": "purple",
+      "frontRight": "red",
+      "rearLeft": "red",
+      "rearRight": "red",
+      "_id": "69ea5252e90d20318173ee5e"
+    },
+    "derpy": false,
+    "bio": "Was summoned from Jimmy Newtron's booger goop.",
+    "date": "2026-04-23T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 4,
+      "health": 5,
+      "focus": 4,
+      "intelligence": 4,
+      "kindness": 3,
+      "_id": "69ea5252e90d20318173ee5f"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69f0f402e90d20318173ee60",
+    "name": "In 1453, the Ottoman Empire captured Constantinople after a 53-day siege, ending the Byzantine Empire",
+    "assembler": "Alex Cihon",
+    "adjectives": ["Stupid", "Multicolor", "Despicable"],
+    "body": {
+      "head": "purple",
+      "frontLeft": "yellow",
+      "frontRight": "purple",
+      "rearLeft": "green",
+      "rearRight": "green",
+      "_id": "69f0f402e90d20318173ee61"
+    },
+    "derpy": false,
+    "bio": "i hate this creature",
+    "date": "2026-04-28T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 3,
+      "health": 2,
+      "focus": 2,
+      "intelligence": 1,
+      "kindness": 3,
+      "_id": "69f0f402e90d20318173ee62"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69f0f66ce90d20318173ee63",
+    "name": "Omni-Man",
+    "assembler": "Jordan K",
+    "adjectives": ["fast", "smart", "strong"],
+    "body": {
+      "head": "green",
+      "frontLeft": "purple",
+      "frontRight": "red",
+      "rearLeft": "blue",
+      "rearRight": "blue",
+      "_id": "6a186c2ce6ef683e96c2d7ce"
+    },
+    "derpy": false,
+    "bio": "A fast, smart, strong super duck that can defeat anyone. He is the strongest duck out there. \"Are you sure?\"",
+    "date": "2026-04-28T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 8,
+      "health": 4,
+      "focus": 5,
+      "intelligence": 5,
+      "kindness": 1,
+      "_id": "6a186c2ce6ef683e96c2d7cf"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69f0fde6e90d20318173ee66",
+    "name": "Tony",
+    "assembler": "Tony",
+    "adjectives": ["Tony", "Toenail", "Laser Eyes"],
+    "body": {
+      "head": "brown",
+      "frontLeft": "brown",
+      "frontRight": "brown",
+      "rearLeft": "brown",
+      "rearRight": "brown",
+      "_id": "69f0fde6e90d20318173ee67"
+    },
+    "derpy": true,
+    "bio": "Tony. Its just tony. Made in the image of Tony, its just tony. All it is is tony and it will never not be tony.",
+    "date": "2026-04-28T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 0,
+      "health": 1,
+      "focus": 0,
+      "intelligence": 0,
+      "kindness": 0,
+      "_id": "69f0fde6e90d20318173ee68"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69f0ffd9e90d20318173ee69",
+    "name": "popo duck",
+    "assembler": "Keanu Crocker",
+    "adjectives": ["fast", "biased", "ignorant"],
+    "body": {
+      "head": "red",
+      "frontLeft": "red",
+      "frontRight": "blue",
+      "rearLeft": "red",
+      "rearRight": "blue",
+      "_id": "69f0ffd9e90d20318173ee6a"
+    },
+    "derpy": true,
+    "bio": "He hates trespassers who jump his fence onto his lawn, loves donuts and coffee, responds violently to any trespassers, he absolutely loves Trump, and is a very great fighter.",
+    "date": "2026-04-28T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 5,
+      "focus": 4,
+      "intelligence": 5,
+      "kindness": 1,
+      "_id": "69f0ffd9e90d20318173ee6b"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12f3b22832ed0ec844cc89",
+      "displayName": "Keanu Crocker",
+      "email": "cmp_kecrocker@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "69f21131e90d20318173ee6c",
+    "name": "Strawberry Sherbet",
+    "assembler": "Bryan Burwell",
+    "adjectives": ["evil", "villainous", "malicious"],
+    "body": {
+      "head": "pink",
+      "frontLeft": "pink",
+      "frontRight": "pink",
+      "rearLeft": "pink",
+      "rearRight": "pink",
+      "_id": "69f21131e90d20318173ee6d"
+    },
+    "derpy": false,
+    "bio": "Strawberry Sherbet wants the world to BURN. She despises the universe as things are, and everything that is a part of it. She wishes to bend the universe entirely at her will, stopping at NOTHING to get what she wants.",
+    "date": "2026-04-29T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 0,
+      "health": 4,
+      "focus": 7,
+      "intelligence": 9,
+      "kindness": 0,
+      "_id": "69f21131e90d20318173ee6e"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12f3d62832ed0ec844cc8c",
+      "displayName": "Bryan Burwell",
+      "email": "cmp_brburwell@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "69f361e4e90d20318173ee6f",
+    "name": "Joffrey",
+    "assembler": "Draven heisler",
+    "adjectives": ["intelligent", "Weak", "Kind"],
+    "body": {
+      "head": "brown",
+      "frontLeft": "purple",
+      "frontRight": "red",
+      "rearLeft": "pink",
+      "rearRight": "red",
+      "_id": "69f361e4e90d20318173ee70"
+    },
+    "derpy": true,
+    "bio": "He is a little derpy but that doesn't stop him from being smart. He doesn't work out often so he isn't very strong.",
+    "date": "2026-04-30T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 1,
+      "health": 1,
+      "focus": 3,
+      "intelligence": 10,
+      "kindness": 5,
+      "_id": "69f361e4e90d20318173ee71"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69f8970ce90d20318173ee72",
+    "name": "The Jack of All Trades",
+    "assembler": "Joshua Miller",
+    "adjectives": ["average", "kind", "easy-going"],
+    "body": {
+      "head": "pink",
+      "frontLeft": "green",
+      "frontRight": "brown",
+      "rearLeft": "purple",
+      "rearRight": "blue",
+      "_id": "69f897c54dd31bd6d2dbd063"
+    },
+    "derpy": false,
+    "bio": "An overall chill duck who loves all, that is at peace with ones true self. Good at most things but is the master of none. Just an average duck for the average day.",
+    "date": "2026-05-04T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 4,
+      "health": 4,
+      "focus": 4,
+      "intelligence": 4,
+      "kindness": 4,
+      "_id": "69f897c54dd31bd6d2dbd064"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "69f89cd7e90d20318173ee75",
+    "name": "Johnathan joestar",
+    "assembler": "bennett kargol",
+    "adjectives": ["chill"],
+    "body": {
+      "head": "blue",
+      "frontLeft": "pink",
+      "frontRight": "pink",
+      "rearLeft": "brown",
+      "rearRight": "yellow",
+      "_id": "69f89cd7e90d20318173ee76"
+    },
+    "derpy": true,
+    "bio": "During his childhood, Jonathan was proud and mischievous, yet gentle. Despite already aspiring to be a \"true gentleman\",[5] Jonathan lacked manners and mostly behaved like a normal child. His mother, having died before he could remember her, and his fellow boys ostracizing him because of his status left Jonathan somewhat lonely.[15] While at first, Jonathan didn't have his future strength of will, Dio unwittingly became the catalyst of his growth by pushing him to the edge and humiliating his girlfriend Erina Pendleton.[16] However, he did have the kindness and courage to immediately jump to Erina's rescue against two bullies bigger than him despite not knowing her.[5]\n\nRegarding Jonathan as a character, Araki has stated that Jonathan was difficult for him to design.[17] He wanted to create a \"first Joestar\" that could function as a symbol of purity and dignity rather than a unique, fresh character. This is reflected in his goals and character, Jonathan strives to become a \"true gentleman.\" He carries his Joestar name with pride, never betraying the code of conduct he has set for himself, and will treat any fellow human with respect unless they prove evil.\n\n\nJoJo is determined to rid the world of Dio's evil\nJonathan also possesses a fierce inner strength and the drive to face and overcome conflict, which Dio calls an \"explosive power\". That drive, fueled by his affection for his friends and loved ones, enabled him to overcome the direst situations, notably managing to save his wife Erina when their boat was overcome with zombies and he was fatally wounded.[18] Jonathan fights for what he believes in, and once he is committed to something, he won't back down until the deed is done. During his journey to find a cure for his father's illness, he was ambushed by a band of misfit hoodlums. He did not so much as flinch as he grasped an assailant's knife within his hand, saying he had much more riding on the fight than merely four fingers.[19]\n\n\nExplaining his reason for going easy on Speedwagon\nAs a gentleman, Jonathan is also kind and positive. Jonathan has a mindset where he tries to imagine the consequences his actions would have on other people, even if they appear to be enemies.[20] He is gentle and sympathetic, feeling pain even as he vanquishes a zombified policeman. Despite his skill in fighting, he will never seriously harm a person without a valid reason. Even after everything Dio has done, Jonathan still considers him his brother, and sheds tears for him.[9] His courteous nature as well as his mental fortitude and ability to withstand fear and pain is the main reason Speedwagon decides to aid him on his journey. During his life, Jonathan has always had an impulse to save others, beginning with Erina, and ending with his thought of a nearby baby just as he was agonizing over Dio's attack.[4]\n\nYet Jonathan can feel righteous fury at the evilness of his foes and will conduct justice by vanquishing them. He admitted that his reason for fighting Dio wasn't out of duty for saving the world, but to avenge his loved ones that Dio had killed.[21] Moreover, he does not pity truly despicable individuals he is not familiar with such as Doobie.\n\nWith his courage and spirit, Jonathan sets a legacy as the first JoJo of the series.\nThis content comes from JoJo's Bizarre Encyclopedia (https://jojowiki.com) and must be attributed to its authors if you are using it on another wiki or web page, as specified in the license.",
+    "date": "2026-05-04T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 9,
+      "health": 8,
+      "focus": 1,
+      "intelligence": 1,
+      "kindness": 1,
+      "_id": "69f89cd7e90d20318173ee77"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6a04b92c05d39d13e4af7370",
+    "name": "Castro Fidel",
+    "assembler": "Thomas Carpenter",
+    "adjectives": ["narcissistic", "power-hungry", "self-serving"],
+    "body": {
+      "head": "purple",
+      "frontLeft": "pink",
+      "frontRight": "brown",
+      "rearLeft": "brown",
+      "rearRight": "yellow",
+      "_id": "6a04b92c05d39d13e4af7371"
+    },
+    "derpy": false,
+    "bio": "He rose to power through his narcissistic and self-serving personality but fell from power and is now cursed to be a duck for all of eternity.",
+    "date": "2026-05-13T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 5,
+      "focus": 4,
+      "intelligence": 5,
+      "kindness": 1,
+      "_id": "6a04b92c05d39d13e4af7372"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12f3e72832ed0ec844cc8d",
+      "displayName": "Thomas Carpenter",
+      "email": "cmp_thcarpenter@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6a1089a0f6b9da7eba757d10",
+    "name": "Acid",
+    "assembler": "Chevy Andrzejczak",
+    "adjectives": ["Funny."],
+    "body": {
+      "head": "green",
+      "frontLeft": "pink",
+      "frontRight": "blue",
+      "rearLeft": "green",
+      "rearRight": "brown",
+      "_id": "6a1089a0f6b9da7eba757d11"
+    },
+    "derpy": false,
+    "bio": "He is green in some places, but he doesn't hurt anyone unless he needs to.",
+    "date": "2026-05-22T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 5,
+      "focus": 3,
+      "intelligence": 3,
+      "kindness": 4,
+      "_id": "6a1089a0f6b9da7eba757d12"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6a108a25f6b9da7eba757d13",
+    "name": "Quack WRLD",
+    "assembler": "Coby Hughes",
+    "adjectives": ["chill", "energetic"],
+    "body": {
+      "head": "pink",
+      "frontLeft": "yellow",
+      "frontRight": "brown",
+      "rearLeft": "green",
+      "rearRight": "red",
+      "_id": "6a108a25f6b9da7eba757d14"
+    },
+    "derpy": false,
+    "bio": "Quack WRLD is a melodic duck rapper floating through heartbreak, pond life, and late-night bread runs. With emotional freestyles, feathered drip, and a voice smoother than lake water, he turns every splash into a hit. From lonely lily pads to packed duck crowds, Quack WRLD proves even a duck can have deep feelings and big dreams.\n\nLLJW 999",
+    "date": "2026-05-22T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 0,
+      "health": 0,
+      "focus": 8,
+      "intelligence": 7,
+      "kindness": 5,
+      "_id": "6a108a25f6b9da7eba757d15"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b1072032832ed0ec844cc77",
+      "displayName": "Coby Hughes",
+      "email": "cmp_cohughes@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6a108b5cf6b9da7eba757d16",
+    "name": "Hernando",
+    "assembler": "Matthew Burnham",
+    "adjectives": ["green"],
+    "body": {
+      "head": "green",
+      "frontLeft": "blue",
+      "frontRight": "green",
+      "rearLeft": "red",
+      "rearRight": "green",
+      "_id": "6a108b5cf6b9da7eba757d17"
+    },
+    "derpy": true,
+    "bio": "UGH im soooo green",
+    "date": "2026-05-22T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 3,
+      "health": 7,
+      "focus": 0,
+      "intelligence": 10,
+      "kindness": 0,
+      "_id": "6a108b5cf6b9da7eba757d18"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6a15ebf7f6b9da7eba757d19",
+    "name": "Tony the Golden Duck (25-26)",
+    "assembler": "Jason Klins",
+    "adjectives": ["Smart", "Supportive", "Innovative", "Self-Driven"],
+    "body": {
+      "head": "#D4AF37",
+      "frontLeft": "#D4AF37",
+      "frontRight": "#D4AF37",
+      "rearLeft": "#D4AF37",
+      "rearRight": "#D4AF37",
+      "_id": "6a15ebf7f6b9da7eba757d1a"
+    },
+    "derpy": false,
+    "bio": "Tony the Golden Duck is a very smart duck. Known for not always doing what he is supposed to be doing, but almost always doing something to grow. Awarded to 25-26 ECTS Computer Programming graduate “20% Tony” (Anthony Spencer), he shares many of the characteristics of his owner. Tony the Golden Duck is one of the most supportive ducks you will ever encounter. He is always looking to help others to learn or understand concepts they may be struggling with. He likes to take time on his own to explore and master new concepts and can often be found challenging himself to accomplish tasks while avoiding all natural shortcuts an otherwise sane individual may take. While all of this is great, he also shares the trait of his owner of sometimes starting projects assigned to him, working very hard on them, and then never actually taking them to their fully completed state (hence the nickname, “20% Tony”). \nThis golden duck also has an arch nemesis, Sir Michael Weed. Sir Michael Weed is known for having many gifts as well, one of them being the ability to hit that elusive 100% completion mark when given tasks and never quitting until that mark is met. This drives Tony the Golden Duck crazy because he is a highly competitive and proud duck who loves to lift all others up…as long they are riding is his wake. Sir Michael Weed needs no such wake; he carries his own weight (and sometimes even Tony’s when dealing with the workplace). \nTony the Golden Duck is also a convincing talker. He has been known to convince people to give him one more chance on something or break from conventional performance metrics, despite his history of incomplete work and the likelihood that his next opportunity will end in a similar fashion. This is because Tony the Golden Duck is recognized by the world that cares about him as an incredibly gifted duck; not a duck that aligns with the standards of a typical duck, but a highly capable duck who can blaze his own path and flourish. \nTony the Golden Duck is someone you want to have around…but you should never leave food out unsupervised, or it will likely go missing (in this case, all 100% of it).",
+    "date": "2026-05-26T00:00:00Z",
+    "approved": true,
+    "stats": {
+      "strength": 100,
+      "health": 100,
+      "focus": 100,
+      "intelligence": 100,
+      "kindness": 100,
+      "_id": "6a15ebf7f6b9da7eba757d1b"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b11c47f2832ed0ec844cc79",
+      "displayName": "Jason Klins",
+      "email": "jklins@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc74",
+        "name": "Darth Vader",
+        "quantity": 1,
+        "slug": "darth_vader",
+        "description": "A dark helmet with a glossy visor.",
+        "imagePath": "skins/images/1796843477114-7eced85787c769e1.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc73",
+        "name": "Luffy Hat",
+        "quantity": 1,
+        "slug": "luffy_hat",
+        "description": "A straw hat with a red band.",
+        "imagePath": "skins/images/1796843494841-795002ae4ed10c56.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b121aa7f2ae4e07437e5064",
+        "name": "Princess Leia",
+        "quantity": 1,
+        "slug": "princess_leia",
+        "description": "A hair cap that has the iconic \"double side buns\" style as worn by Princess Leia in Star Wars Episode IV - A New Hope",
+        "imagePath": "skins/images/1796843527474-75396a7c22c08301.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6a16fc01f6b9da7eba757d1e",
+    "name": "Anderdingus",
+    "assembler": "Elijah Schlecht",
+    "adjectives": ["rizzy", "chill", "sigma"],
+    "body": {
+      "head": "blue",
+      "frontLeft": "purple",
+      "frontRight": "yellow",
+      "rearLeft": "yellow",
+      "rearRight": "blue",
+      "_id": "6a1705e1f6b9da7eba757d36"
+    },
+    "derpy": false,
+    "bio": "Anderdingus is a world champion in badminton and trains daily, lifting huge weights and rizzing up the huzz.",
+    "date": "2026-05-27T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 4,
+      "focus": 5,
+      "intelligence": 5,
+      "kindness": 1,
+      "_id": "6a1705e1f6b9da7eba757d37"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bc0f2832ed0ec844cc86",
+      "displayName": "Elijah Schlecht",
+      "email": "cmp_elschlecht@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6a17710ef6b9da7eba757d38",
+    "name": "Wilbert",
+    "assembler": "Abigail Russell",
+    "adjectives": ["Silly", "unreliable", "traumatized"],
+    "body": {
+      "head": "pink",
+      "frontLeft": "blue",
+      "frontRight": "purple",
+      "rearLeft": "red",
+      "rearRight": "yellow",
+      "_id": "6a17710ef6b9da7eba757d39"
+    },
+    "derpy": false,
+    "bio": "Just a silly little guy with some issues",
+    "date": "2026-05-27T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 5,
+      "focus": 2,
+      "intelligence": 1,
+      "kindness": 7,
+      "_id": "6a17710ef6b9da7eba757d3a"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6a17839cf6b9da7eba757d3b",
+    "name": "Haruko",
+    "assembler": "Brooks Keller",
+    "adjectives": [
+      "mean",
+      "confident",
+      "cocky",
+      "slightly-sweet",
+      "passionate"
+    ],
+    "body": {
+      "head": "pink",
+      "frontLeft": "pink",
+      "frontRight": "pink",
+      "rearLeft": "pink",
+      "rearRight": "pink",
+      "_id": "6a17839cf6b9da7eba757d3c"
+    },
+    "derpy": true,
+    "bio": "Haruko is a mean but slightly sweet duck if you get to know him. He is very passionate about the things he likes however, and has big aspirations.",
+    "date": "2026-05-27T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 3,
+      "health": 6,
+      "focus": 6,
+      "intelligence": 5,
+      "kindness": 0,
+      "_id": "6a17839cf6b9da7eba757d3d"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6a1981f5e6ef683e96c2d7d0",
+    "name": "Goffrey",
+    "assembler": "Draven Heisler",
+    "adjectives": ["Strong", "Brave", "Dumb"],
+    "body": {
+      "head": "blue",
+      "frontLeft": "blue",
+      "frontRight": "purple",
+      "rearLeft": "purple",
+      "rearRight": "red",
+      "_id": "6a1981f5e6ef683e96c2d7d1"
+    },
+    "derpy": true,
+    "bio": "Brother to Joffrey, but he went to the gym and hit the books rather than read them.",
+    "date": "2026-05-28T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 7,
+      "health": 8,
+      "focus": 0,
+      "intelligence": 0,
+      "kindness": 5,
+      "_id": "6a1981f5e6ef683e96c2d7d2"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12f3a92832ed0ec844cc88",
+      "displayName": "Draven Heisler",
+      "email": "cmp_drheisler@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6a1ec71fe6ef683e96c2d7d3",
+    "name": "Ornox",
+    "assembler": "Glen Sheldon",
+    "adjectives": ["serious", "monotone", "unimpressed"],
+    "body": {
+      "head": "purple",
+      "frontLeft": "red",
+      "frontRight": "yellow",
+      "rearLeft": "purple",
+      "rearRight": "blue",
+      "_id": "6a1ec71fe6ef683e96c2d7d4"
+    },
+    "derpy": false,
+    "bio": "A duck that is tired of life. he has seen a lot and can't find it in him to care about most things.",
+    "date": "2026-06-02T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 6,
+      "health": 1,
+      "focus": 4,
+      "intelligence": 6,
+      "kindness": 3,
+      "_id": "6a1ec71fe6ef683e96c2d7d5"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12f3b42832ed0ec844cc8a",
+      "displayName": "Glen Sheldon",
+      "email": "cmp_glsheldon@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc74",
+        "name": "Darth Vader",
+        "quantity": 1,
+        "slug": "darth_vader",
+        "description": "A dark helmet with a glossy visor.",
+        "imagePath": "skins/images/1796843477114-7eced85787c769e1.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6aa427ff067c7a7403fe8d63",
+    "name": "nadroj",
+    "assembler": "Dakota Kuhn",
+    "adjectives": ["The G.O.A.T"],
+    "body": {
+      "head": "blue",
+      "frontLeft": "blue",
+      "frontRight": "purple",
+      "rearLeft": "green",
+      "rearRight": "blue",
+      "_id": "6aa427ff067c7a7403fe8d64"
+    },
+    "derpy": true,
+    "bio": "The greatest of all time at everything.",
+    "date": "2026-09-11T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 7,
+      "health": 6,
+      "focus": 0,
+      "intelligence": 6,
+      "kindness": 1,
+      "_id": "6aa427ff067c7a7403fe8d65"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": {
+      "_id": "6b16e5542832ed0ec844cc91",
+      "displayName": "Dakota Kuhn",
+      "email": "cmp_dakuhn@ects.org"
+    },
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6aa7dd14067c7a7403fe8d66",
+    "name": "Pyres",
+    "assembler": "David Smith",
+    "adjectives": ["wise", "forgiving", "technical"],
+    "body": {
+      "head": "blue",
+      "frontLeft": "red",
+      "frontRight": "yellow",
+      "rearLeft": "blue",
+      "rearRight": "blue",
+      "_id": "6aa7dd14067c7a7403fe8d67"
+    },
+    "derpy": false,
+    "bio": "Pyres was originally born a red duck, a color commonly associated with power and brawn. However, that’s all change for Pyres when he was bitten by an off-colored snake while traveling with a couple of friends. The symptoms only began to show a couple weeks after the incident, parts of his body beginning to show blue and yellow pigment out of seemingly nowhere, and by the day it would spread more and more. But as it was taking hold, he couldn’t help but feel himself getting smarter. More perceptive. Sure, he wanted it gone, but whatever it was doing was giving him a life he never had. So instead of going to get it cured, he chose to accept the new changes, the only identity of his past life being a small red sleeve on his left side.\n\nDue to the nature of the infection, he tends to only speak in the Python programming language. Ducks don’t really know about the world of code where he’s from, meaning that he’s the only expert there. This isn’t to say he knows other languages though.",
+    "date": "2026-09-14T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 3,
+      "health": 3,
+      "focus": 5,
+      "intelligence": 5,
+      "kindness": 4,
+      "_id": "6aa7dd14067c7a7403fe8d68"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbd52832ed0ec844cc7a",
+      "displayName": "David Smith",
+      "email": "cmp_dasmith@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6aad429b067c7a7403fe8d69",
+    "name": "Yoobdamuk",
+    "assembler": "Duane Olesnanik",
+    "adjectives": ["unlucky", "peaceful", "optimistic", "confused"],
+    "body": {
+      "head": "purple",
+      "frontLeft": "pink",
+      "frontRight": "pink",
+      "rearLeft": "red",
+      "rearRight": "pink",
+      "_id": "6aad49ab067c7a7403fe8d6e"
+    },
+    "derpy": true,
+    "bio": "He's not very capable, but he's trying his best. Even though he has many difficulties in life, he still loves talking to his friends, and he sees everyone as a friend. He doesn't know very much, but he'll try to answer any questions you have.",
+    "date": "2026-09-18T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 2,
+      "health": 8,
+      "focus": 5,
+      "intelligence": 1,
+      "kindness": 10,
+      "_id": "6aad49ab067c7a7403fe8d6f"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbdd2832ed0ec844cc7e",
+      "displayName": "Duane Olesnanik",
+      "email": "cmp_duolesnanik@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b145d522a03a52155980a0b",
+        "name": "The Grinch",
+        "quantity": 1,
+        "slug": "the_grinch",
+        "description": "You're a mean one!",
+        "imagePath": "skins/images/1796843588550-a432e758630279e6.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6ab12ff3067c7a7403fe8d70",
+    "name": "Kristopher Luh (K. Luh)",
+    "assembler": "Mykyta Ivanov",
+    "adjectives": [
+      "smart",
+      "logical",
+      "devious",
+      "evil",
+      "radioactive",
+      "inventive",
+      "creative"
+    ],
+    "body": {
+      "head": "green",
+      "frontLeft": "green",
+      "frontRight": "green",
+      "rearLeft": "green",
+      "rearRight": "green",
+      "_id": "6ac8ec13067c7a7403fe8d7c"
+    },
+    "derpy": true,
+    "bio": "Kris was always smart but weak, so once he decided to change that, coincidentally he watched hulk recently and decided to replicate what he saw in the movie. So, he ate some uranium but instead of becoming stronger, he became weaker and even smarter and turned into a supervillain! Now he terrorizes Duckland from time to time with his inventions to try and conquer it all! Will anyone be able to stop him?\n\nOh yeah and he also turned radioactive green, and nobody knows what he looked like before.",
+    "date": "2026-09-21T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 0,
+      "health": 10,
+      "focus": 10,
+      "intelligence": 10,
+      "kindness": 2,
+      "_id": "6ac8ec13067c7a7403fe8d7d"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": {
+      "_id": "6b1abb8a2832ed0ec844cc95",
+      "displayName": "Mykyta Ivanov",
+      "email": "cmp_myivanov@ects.org"
+    },
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6abba98a067c7a7403fe8d75",
+    "name": "cerfahven",
+    "assembler": "Allyn Schnars",
+    "adjectives": ["dumb", "kind", "tanky"],
+    "body": {
+      "head": "brown",
+      "frontLeft": "brown",
+      "frontRight": "blue",
+      "rearLeft": "red",
+      "rearRight": "brown",
+      "_id": "6abba98a067c7a7403fe8d76"
+    },
+    "derpy": true,
+    "bio": "He loves making friends and he's super cool, because he likes turtles, and he's kind of a goober, he's always positive because he's too stupid to see evil.",
+    "date": "2026-09-29T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 0,
+      "health": 2,
+      "focus": 8,
+      "intelligence": 0,
+      "kindness": 10,
+      "_id": "6abba98a067c7a7403fe8d77"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbd92832ed0ec844cc7b",
+      "displayName": "Allyn Schnars",
+      "email": "cmp_alschnars@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": {
+      "skin_id": "6b106f8a2832ed0ec844cc73",
+      "name": "Luffy Hat"
+    },
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc73",
+        "name": "Luffy Hat",
+        "quantity": 1,
+        "slug": "luffy_hat",
+        "description": "A straw hat with a red band.",
+        "imagePath": "skins/images/1796843494841-795002ae4ed10c56.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6ac8edac067c7a7403fe8d7e",
+    "name": "duckity",
+    "assembler": "Evan Burlingame",
+    "adjectives": ["dumb"],
+    "body": {
+      "head": "yellow",
+      "frontLeft": "blue",
+      "frontRight": "green",
+      "rearLeft": "pink",
+      "rearRight": "purple",
+      "_id": "6ac8edac067c7a7403fe8d7f"
+    },
+    "derpy": true,
+    "bio": "I know something but i dont know what.",
+    "date": "2026-10-09T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 10,
+      "health": 10,
+      "focus": 0,
+      "intelligence": 0,
+      "kindness": 0,
+      "_id": "6ac8edac067c7a7403fe8d80"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": null,
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6ac8eeb4067c7a7403fe8d81",
+    "name": "Big boy Dingleberry",
+    "assembler": "Blake DiLuzio",
+    "adjectives": ["smart", "sarcastic", "athletic"],
+    "body": {
+      "head": "brown",
+      "frontLeft": "green",
+      "frontRight": "yellow",
+      "rearLeft": "green",
+      "rearRight": "blue",
+      "_id": "6ac8eeb4067c7a7403fe8d82"
+    },
+    "derpy": true,
+    "bio": "Big boy Dingleberry is quite a chill dude. He likes to read classic literature and code in his free time.",
+    "date": "2026-10-09T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 4,
+      "health": 6,
+      "focus": 4,
+      "intelligence": 3,
+      "kindness": 3,
+      "_id": "6ac8eeb4067c7a7403fe8d83"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbde2832ed0ec844cc81",
+      "displayName": "Blake DiLuzio",
+      "email": "cmp_bldiluzio@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": {
+      "skin_id": "6b106f8a2832ed0ec844cc75",
+      "name": "Santa Hat"
+    },
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6ac8f6cd067c7a7403fe8d84",
+    "name": "Chamo",
+    "assembler": "David Smith",
+    "adjectives": ["patient", "agile", "mismatched"],
+    "body": {
+      "head": "purple",
+      "frontLeft": "green",
+      "frontRight": "purple",
+      "rearLeft": "green",
+      "rearRight": "purple",
+      "_id": "6ac8f6cd067c7a7403fe8d85"
+    },
+    "derpy": true,
+    "bio": "Chamo was born from different parents, that being a purple and a green duck, leading to his skin becoming a combination of the two. With this mismatch, his personality can sometimes become either a really patient person, or he'll like to rush stuff. This personality has had some complications in his life, changing at weird times when it doesn't call for it, and it can sometimes lead him to be careless with stuff when he should be protecting it.\n\nHe met Pyres, (colors: Blue Head, red left body, yellow right body, blue tailed) roughly around high-school, back  before he was only showing signs of blue and yellow pigment. Despite Pyres being more technological ever since he gained his new skin, and Chamo being focused but sometimes quick, they found that they could likely work together, Pyres stating that Chamo can sometimes blow through tasks like it's nothing as long as he watches from afar. They're pretty good friends to this day.\n\nEventually, with modern day medicine, Chamo found a way to regulate the random bursts of hyperactivity, him only needing to take medication every day to keep himself regulated. That's not to say that he doesn't miss the quicker side of him at times.",
+    "date": "2026-10-09T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 2,
+      "health": 2,
+      "focus": 7,
+      "intelligence": 4,
+      "kindness": 5,
+      "_id": "6ac8f6cd067c7a7403fe8d86"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbd52832ed0ec844cc7a",
+      "displayName": "David Smith",
+      "email": "cmp_dasmith@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6ad23621067c7a7403fe8d87",
+    "name": "Christian Jones the 2nd",
+    "assembler": "Zachary Jones",
+    "adjectives": ["genius", "nuisance", "independant"],
+    "body": {
+      "head": "pink",
+      "frontLeft": "red",
+      "frontRight": "purple",
+      "rearLeft": "purple",
+      "rearRight": "pink",
+      "_id": "6adb6e11067c7a7403fe8d8a"
+    },
+    "derpy": false,
+    "bio": "I am the son to christian jay lehman and zach. im the goat. im independent and dont like anyone",
+    "date": "2026-10-16T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 10,
+      "health": 3,
+      "focus": 0,
+      "intelligence": 7,
+      "kindness": 0,
+      "_id": "6adb6e11067c7a7403fe8d8b"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbe02832ed0ec844cc83",
+      "displayName": "Zachary Jones",
+      "email": "cmp_zajones@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc74",
+        "name": "Darth Vader",
+        "quantity": 1,
+        "slug": "darth_vader",
+        "description": "A dark helmet with a glossy visor.",
+        "imagePath": "skins/images/1796843477114-7eced85787c769e1.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6adb6f39067c7a7403fe8d8c",
+    "name": "Duckfenshmirtz",
+    "assembler": "Michael Ednie",
+    "adjectives": ["Evil", "Dramatic", "Incompetent"],
+    "body": {
+      "head": "blue",
+      "frontLeft": "blue",
+      "frontRight": "purple",
+      "rearLeft": "blue",
+      "rearRight": "blue",
+      "_id": "6adb6f39067c7a7403fe8d8d"
+    },
+    "derpy": true,
+    "bio": "Duckfenshmirtz is a self-proclaimed evil scientist with an unfortunate past, questionable inventions, and an endless supply of ridiculous plans. Despite his dreams of world domination, his schemes almost always end in spectacular failure. Dramatic, misunderstood, and hilariously incompetent, he never gives up on being the greatest villain in the Tri-State Area.",
+    "date": "2026-10-23T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 3,
+      "health": 2,
+      "focus": 4,
+      "intelligence": 10,
+      "kindness": 1,
+      "_id": "6adb6f39067c7a7403fe8d8e"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbd92832ed0ec844cc7d",
+      "displayName": "Michael Ednie",
+      "email": "cmp_miednie@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": {
+      "skin_id": "6b106f8a2832ed0ec844cc75",
+      "name": "Santa Hat"
+    },
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc74",
+        "name": "Darth Vader",
+        "quantity": 1,
+        "slug": "darth_vader",
+        "description": "A dark helmet with a glossy visor.",
+        "imagePath": "skins/images/1796843477114-7eced85787c769e1.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6adf5573067c7a7403fe8d8f",
+    "name": "Sir Ivy",
+    "assembler": "Abigale Gabbard",
+    "adjectives": ["chill", "kind", "thoughtful"],
+    "body": {
+      "head": "red",
+      "frontLeft": "red",
+      "frontRight": "yellow",
+      "rearLeft": "red",
+      "rearRight": "red",
+      "_id": "6adf5573067c7a7403fe8d90"
+    },
+    "derpy": true,
+    "bio": "Sir Ivy is a chill, careful and thoughtful duck that likes to surround themselves with other ducks like them. They like to spend their time helping others and focusing on bringing other people up.",
+    "date": "2026-10-26T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 3,
+      "health": 4,
+      "focus": 5,
+      "intelligence": 4,
+      "kindness": 4,
+      "_id": "6adf5573067c7a7403fe8d91"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbd92832ed0ec844cc7c",
+      "displayName": "Abigale Gabbard",
+      "email": "cmp_abgabbard@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6ae0a42c067c7a7403fe8d92",
+    "name": "Kazu",
+    "assembler": "David Smith",
+    "adjectives": ["imaginative", "complex", "dual-sided"],
+    "body": {
+      "head": "red",
+      "frontLeft": "red",
+      "frontRight": "red",
+      "rearLeft": "red",
+      "rearRight": "red",
+      "_id": "6b12d73af2ae4e07437e5066"
+    },
+    "derpy": false,
+    "bio": "Kazu is a surprisingly normal duck when it comes to his color. In duck town, most of the ducks tend to have a mismatch in their palette, having 2, 3, or even 4 colors assigned to them. As a full red duck, constitution is his main lead, boasting both strength and health throughout his lifespan. This means that injuries seem to not really affect this duck.\n\nHis personality is one to be noted on, being a pretty nice duck, willing to help with just about anything, but it's pretty easy to strike a nerve. Therefore, it's pretty bad with criticism.\n\nIt also has pretty big dreams, such that most of the time, it can create whole new ideas in the fraction of a second when the time calls for it.",
+    "date": "2026-10-27T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 14,
+      "health": 7,
+      "focus": 5,
+      "intelligence": 8,
+      "kindness": 4,
+      "_id": "6b12d73af2ae4e07437e5065"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12bbd52832ed0ec844cc7a",
+      "displayName": "David Smith",
+      "email": "cmp_dasmith@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6af3276f067c7a7403fe8d95",
+    "name": "Amazing Duck",
+    "assembler": "Christian Lehman",
+    "adjectives": ["amazing", "awesome", "cool"],
+    "body": {
+      "head": "yellow",
+      "frontLeft": "purple",
+      "frontRight": "blue",
+      "rearLeft": "brown",
+      "rearRight": "brown",
+      "_id": "6af3276f067c7a7403fe8d96"
+    },
+    "derpy": false,
+    "bio": "He's an Amazing Duck.\nA duck sooooo amazing, that he leaves you in awe.\nA duck so duck, that they're a duck.\nHe's a duck that reminds you that you're not a duck, just by looking at him.",
+    "date": "2026-11-06T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 1,
+      "health": 1,
+      "focus": 2,
+      "intelligence": 8,
+      "kindness": 8,
+      "_id": "6af3276f067c7a7403fe8d97"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": {
+      "_id": "6b1aba912832ed0ec844cc93",
+      "displayName": "Christian Lehman",
+      "email": "cmp_chlehman@ects.org"
+    },
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6af32dd1067c7a7403fe8d98",
+    "name": "Durr",
+    "assembler": "Kerry Sowers",
+    "adjectives": ["Dumb as hell", "Clueless", "Reprehensible"],
+    "body": {
+      "head": "yellow",
+      "frontLeft": "purple",
+      "frontRight": "blue",
+      "rearLeft": "yellow",
+      "rearRight": "yellow",
+      "_id": "6af32dd1067c7a7403fe8d99"
+    },
+    "derpy": true,
+    "bio": "He just kind of showed up one day. The inner machinations of his mind are an enigma. Only responds with \"durrrr\" or something adjacent to it, unless the topic involves steel manufacturing.",
+    "date": "2026-11-10T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 5,
+      "health": 10,
+      "focus": 2,
+      "intelligence": 0,
+      "kindness": 3,
+      "_id": "6af32dd1067c7a7403fe8d9a"
+    },
+    "__v": 0,
+    "notes": {},
+    "owner": {
+      "_id": "6b16bdfe2832ed0ec844cc90",
+      "displayName": "Kerry Sowers",
+      "email": "cmp_kesowers@ects.org"
+    },
+    "skin_equiped": null,
+    "available_skins": []
+  },
+  {
+    "_id": "6b05c80a067c7a7403fe8da5",
+    "name": "greg gerg",
+    "assembler": "Keanu Crocker",
+    "adjectives": ["special", "artistic(!=r", "==u)", "stoopid"],
+    "body": {
+      "head": "brown",
+      "frontLeft": "yellow",
+      "frontRight": "pink",
+      "rearLeft": "green",
+      "rearRight": "pink",
+      "_id": "6b05c80a067c7a7403fe8da6"
+    },
+    "derpy": false,
+    "bio": "I like sniff paint it smell good :) I like colors and doggo. #GO DOGGO",
+    "date": "2026-11-24T00:00:00.000Z",
+    "approved": true,
+    "stats": {
+      "strength": 10,
+      "health": 5,
+      "focus": 5,
+      "intelligence": 0,
+      "kindness": 0,
+      "_id": "6b05c80a067c7a7403fe8da7"
+    },
+    "__v": 0,
+    "owner": {
+      "_id": "6b12f3b22832ed0ec844cc89",
+      "displayName": "Keanu Crocker",
+      "email": "cmp_kecrocker@ects.org"
+    },
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6b11c3ebf2ae4e07437e505e",
+    "name": "Aidan Mallon",
+    "assembler": "Bennett Kargol",
+    "adjectives": ["dumb"],
+    "body": {
+      "head": "yellow",
+      "frontLeft": "blue",
+      "frontRight": "green",
+      "rearLeft": "brown",
+      "rearRight": "pink",
+      "_id": "6b11c3ebf2ae4e07437e505f"
+    },
+    "derpy": false,
+    "bio": "hes adain",
+    "date": "2026-12-03T00:00:00.000Z",
+    "approved": true,
+    "owner": {
+      "_id": "6b11c39e2832ed0ec844cc78",
+      "displayName": "Bennett Kargol",
+      "email": "cmp_bekargol@ects.org"
+    },
+    "stats": {
+      "strength": 5,
+      "health": 5,
+      "focus": 2,
+      "intelligence": 1,
+      "kindness": 1,
+      "_id": "6b11c3ebf2ae4e07437e5060"
+    },
+    "__v": 0,
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6b11c47bf2ae4e07437e5061",
+    "name": "Grunkfusness Jr.",
+    "assembler": "Logan Ul",
+    "adjectives": ["short", "rockandstone", "moneyhungry"],
+    "body": {
+      "head": "yellow",
+      "frontLeft": "brown",
+      "frontRight": "red",
+      "rearLeft": "purple",
+      "rearRight": "pink",
+      "_id": "6b11c47bf2ae4e07437e5062"
+    },
+    "derpy": false,
+    "bio": "Grunkfusness Jr. is a duck junior to the senior grunkfusness. A great duck with a dwarfs spirit.",
+    "date": "2026-12-03T00:00:00.000Z",
+    "approved": true,
+    "owner": {
+      "_id": "6b1071822832ed0ec844cc76",
+      "displayName": "Logan Ul",
+      "email": "cmp_loul@ects.org"
+    },
+    "stats": {
+      "strength": 5,
+      "health": 4,
+      "focus": 3,
+      "intelligence": 2,
+      "kindness": 5,
+      "_id": "6b11c47bf2ae4e07437e5063"
+    },
+    "__v": 0,
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  },
+  {
+    "_id": "6b12d7faf2ae4e07437e5067",
+    "name": "verity",
+    "assembler": "Zachary Jones",
+    "adjectives": ["all-knowing", "joyful", "serene"],
+    "body": {
+      "head": "yellow",
+      "frontLeft": "yellow",
+      "frontRight": "yellow",
+      "rearLeft": "yellow",
+      "rearRight": "yellow",
+      "_id": "6b12d7faf2ae4e07437e5068"
+    },
+    "derpy": false,
+    "bio": "I'm a fully yellow duck who represents wisdom, peace, and happiness. I'm all-knowing, meaning I have an answer to every question and a solution to every problem. I have a serene personality and a joyful spirit, and I like to make learning fun for everyone around me.",
+    "date": "2026-12-04T00:00:00.000Z",
+    "approved": false,
+    "owner": {
+      "_id": "6b12bbe02832ed0ec844cc83",
+      "displayName": "Zachary Jones",
+      "email": "cmp_zajones@ects.org"
+    },
+    "stats": {
+      "strength": 0,
+      "health": 0,
+      "focus": 0,
+      "intelligence": 10,
+      "kindness": 10,
+      "_id": "6b12d7faf2ae4e07437e5069"
+    },
+    "__v": 0,
+    "notes": {},
+    "skin_equiped": null,
+    "available_skins": [
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc74",
+        "name": "Darth Vader",
+        "quantity": 1,
+        "slug": "darth_vader",
+        "description": "A dark helmet with a glossy visor.",
+        "imagePath": "skins/images/1796843477114-7eced85787c769e1.jpeg",
+        "imageMimeType": "image/jpeg"
+      },
+      {
+        "skin_id": "6b106f8a2832ed0ec844cc75",
+        "name": "Santa Hat",
+        "quantity": 1,
+        "slug": "santa_hat",
+        "description": "A red festive hat with a white pom-pom.",
+        "imagePath": "skins/images/1796843548115-4f4548bfd2af523d.jpeg",
+        "imageMimeType": "image/jpeg"
+      }
+    ]
+  }
+]
